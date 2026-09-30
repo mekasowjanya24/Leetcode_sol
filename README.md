@@ -46,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0455-assign-cookies](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0455-assign-cookies) |
 | [0486-predict-the-winner](https://github.com/mekasowjanya24/Leetcode_sol/tree/main/0486-predict-the-winner/) | Medium |
 | [0496-next-greater-element-i](https://github.com/mekasowjanya24/Leetcode_sol/tree/main/0496-next-greater-element-i/) | Easy |
+| [0503-next-greater-element-ii](https://github.com/mekasowjanya24/Leetcode_sol/tree/main/0503-next-greater-element-ii/) | Medium |
 | [0566-reshape-the-matrix](https://github.com/mekasowjanya24/Leetcode_sol/tree/main/0566-reshape-the-matrix/) | Easy |
 | [0605-can-place-flowers](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0605-can-place-flowers) |
 | [0682-baseball-game](https://github.com/mekasowjanya24/Leetcode_sol/tree/main/0682-baseball-game/) | Easy |
@@ -166,6 +167,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0225-implement-stack-using-queues](https://github.com/mekasowjanya24/Leetcode_sol/tree/main/0225-implement-stack-using-queues/) | Easy |
 | [0232-implement-queue-using-stacks](https://github.com/mekasowjanya24/Leetcode_sol/tree/main/0232-implement-queue-using-stacks/) | Easy |
 | [0496-next-greater-element-i](https://github.com/mekasowjanya24/Leetcode_sol/tree/main/0496-next-greater-element-i/) | Easy |
+| [0503-next-greater-element-ii](https://github.com/mekasowjanya24/Leetcode_sol/tree/main/0503-next-greater-element-ii/) | Medium |
 | [0678-valid-parenthesis-string](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0678-valid-parenthesis-string) |
 | [0682-baseball-game](https://github.com/mekasowjanya24/Leetcode_sol/tree/main/0682-baseball-game/) | Easy |
 | [1021-remove-outermost-parentheses](https://github.com/mekasowjanya24/Leetcode_sol/tree/main/1021-remove-outermost-parentheses/) | Easy |
@@ -204,4 +206,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0496-next-greater-element-i](https://github.com/mekasowjanya24/Leetcode_sol/tree/main/0496-next-greater-element-i/) | Easy |
+| [0503-next-greater-element-ii](https://github.com/mekasowjanya24/Leetcode_sol/tree/main/0503-next-greater-element-ii/) | Medium |
 <!---LeetCode Topics End-->
