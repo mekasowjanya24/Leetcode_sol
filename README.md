@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0007-reverse-integer](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0007-reverse-integer) |
 | [0029-divide-two-integers](https://github.com/mekasowjanya24/Leetcode_sol/tree/main/0029-divide-two-integers/) | Medium |
 | [0050-powx-n](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0050-powx-n) |
+| [0067-add-binary](https://github.com/mekasowjanya24/Leetcode_sol/tree/main/0067-add-binary/) | Easy |
 | [0168-excel-sheet-column-title](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0168-excel-sheet-column-title) |
 | [0263-ugly-number](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0263-ugly-number) |
 | [0292-nim-game](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0292-nim-game) |
@@ -25,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/mekasowjanya24/Leetcode_sol/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
+| [0067-add-binary](https://github.com/mekasowjanya24/Leetcode_sol/tree/main/0067-add-binary/) | Easy |
 | [0168-excel-sheet-column-title](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0168-excel-sheet-column-title) |
 | [0345-reverse-vowels-of-a-string](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0345-reverse-vowels-of-a-string) |
 | [0383-ransom-note](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0383-ransom-note) |
@@ -113,6 +115,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0067-add-binary](https://github.com/mekasowjanya24/Leetcode_sol/tree/main/0067-add-binary/) | Easy |
 | [0412-fizz-buzz](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0412-fizz-buzz) |
 | [0415-add-strings](https://github.com/mekasowjanya24/Leetcode_sol/tree/main/0415-add-strings/) | Easy |
 | [0566-reshape-the-matrix](https://github.com/mekasowjanya24/Leetcode_sol/tree/main/0566-reshape-the-matrix/) | Easy |
@@ -121,6 +124,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0029-divide-two-integers](https://github.com/mekasowjanya24/Leetcode_sol/tree/main/0029-divide-two-integers/) | Medium |
+| [0067-add-binary](https://github.com/mekasowjanya24/Leetcode_sol/tree/main/0067-add-binary/) | Easy |
 | [0191-number-of-1-bits](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0191-number-of-1-bits) |
 | [0342-power-of-four](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0342-power-of-four) |
 ## Divide and Conquer
