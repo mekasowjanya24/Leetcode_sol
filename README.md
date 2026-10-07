@@ -2,8 +2,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 <!---LeetCode Topics Start-->
 # LeetCode Topics
 ## Math
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0007-reverse-integer](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0007-reverse-integer) |
 | [0029-divide-two-integers](https://github.com/mekasowjanya24/Leetcode_sol/tree/main/0029-divide-two-integers/) | Medium |
 | [0050-powx-n](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0050-powx-n) |
@@ -27,8 +27,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3622-check-divisibility-by-digit-sum-and-product](https://github.com/mekasowjanya24/Leetcode_sol/tree/main/3622-check-divisibility-by-digit-sum-and-product/) | Easy |
 | [4000-largest-integer-with-given-digit-sum](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/4000-largest-integer-with-given-digit-sum) |
 ## String
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/mekasowjanya24/Leetcode_sol/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
 | [0067-add-binary](https://github.com/mekasowjanya24/Leetcode_sol/tree/main/0067-add-binary/) | Easy |
 | [0168-excel-sheet-column-title](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0168-excel-sheet-column-title) |
@@ -40,8 +40,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1021-remove-outermost-parentheses](https://github.com/mekasowjanya24/Leetcode_sol/tree/main/1021-remove-outermost-parentheses/) | Easy |
 | [1154-day-of-the-year](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/1154-day-of-the-year) |
 ## Array
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0011-container-with-most-water](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0011-container-with-most-water) |
 | [0045-jump-game-ii](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0055-jump-game) |
@@ -63,28 +63,30 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0860-lemonade-change](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0860-lemonade-change) |
 | [0976-largest-perimeter-triangle](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0976-largest-perimeter-triangle) |
 | [1013-partition-array-into-three-parts-with-equal-sum](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/1013-partition-array-into-three-parts-with-equal-sum) |
+| [2560-house-robber-iv](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/2560-house-robber-iv) |
 | [3074-apple-redistribution-into-boxes](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/3074-apple-redistribution-into-boxes) |
 ## Hash Table
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/mekasowjanya24/Leetcode_sol/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
 | [0349-intersection-of-two-arrays](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0349-intersection-of-two-arrays) |
 | [0383-ransom-note](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0383-ransom-note) |
 | [0496-next-greater-element-i](https://github.com/mekasowjanya24/Leetcode_sol/tree/main/0496-next-greater-element-i/) | Easy |
 ## Two Pointers
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0011-container-with-most-water](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0011-container-with-most-water) |
 | [0345-reverse-vowels-of-a-string](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0345-reverse-vowels-of-a-string) |
 | [0349-intersection-of-two-arrays](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0349-intersection-of-two-arrays) |
 | [0455-assign-cookies](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0455-assign-cookies) |
 ## Binary Search
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0349-intersection-of-two-arrays](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0349-intersection-of-two-arrays) |
+| [2560-house-robber-iv](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/2560-house-robber-iv) |
 ## Sorting
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0056-merge-intervals](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0056-merge-intervals) |
 | [0349-intersection-of-two-arrays](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0349-intersection-of-two-arrays) |
 | [0435-non-overlapping-intervals](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0435-non-overlapping-intervals) |
@@ -92,61 +94,61 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0976-largest-perimeter-triangle](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0976-largest-perimeter-triangle) |
 | [3074-apple-redistribution-into-boxes](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/3074-apple-redistribution-into-boxes) |
 ## Recursion
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0050-powx-n](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0050-powx-n) |
 | [0326-power-of-three](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0342-power-of-four) |
 | [0486-predict-the-winner](https://github.com/mekasowjanya24/Leetcode_sol/tree/main/0486-predict-the-winner/) | Medium |
 | [0509-fibonacci-number](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0509-fibonacci-number) |
 ## Brainteaser
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0292-nim-game](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0292-nim-game) |
 ## Minimax
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0292-nim-game](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0292-nim-game) |
 | [0486-predict-the-winner](https://github.com/mekasowjanya24/Leetcode_sol/tree/main/0486-predict-the-winner/) | Medium |
 ## Game Theory
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0292-nim-game](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0292-nim-game) |
 | [0486-predict-the-winner](https://github.com/mekasowjanya24/Leetcode_sol/tree/main/0486-predict-the-winner/) | Medium |
 ## Nim Game
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0292-nim-game](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0292-nim-game) |
 ## Impartial Game
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0292-nim-game](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0292-nim-game) |
 ## Simulation
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0067-add-binary](https://github.com/mekasowjanya24/Leetcode_sol/tree/main/0067-add-binary/) | Easy |
 | [0412-fizz-buzz](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0412-fizz-buzz) |
 | [0415-add-strings](https://github.com/mekasowjanya24/Leetcode_sol/tree/main/0415-add-strings/) | Easy |
 | [0566-reshape-the-matrix](https://github.com/mekasowjanya24/Leetcode_sol/tree/main/0566-reshape-the-matrix/) | Easy |
 | [0682-baseball-game](https://github.com/mekasowjanya24/Leetcode_sol/tree/main/0682-baseball-game/) | Easy |
 ## Bit Manipulation
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0029-divide-two-integers](https://github.com/mekasowjanya24/Leetcode_sol/tree/main/0029-divide-two-integers/) | Medium |
 | [0067-add-binary](https://github.com/mekasowjanya24/Leetcode_sol/tree/main/0067-add-binary/) | Easy |
 | [0191-number-of-1-bits](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0191-number-of-1-bits) |
 | [0342-power-of-four](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0342-power-of-four) |
 ## Divide and Conquer
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0191-number-of-1-bits](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0191-number-of-1-bits) |
 ## Counting
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0383-ransom-note](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0383-ransom-note) |
 ## Greedy
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0011-container-with-most-water](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0011-container-with-most-water) |
 | [0045-jump-game-ii](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0055-jump-game) |
@@ -158,17 +160,18 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0976-largest-perimeter-triangle](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0976-largest-perimeter-triangle) |
 | [1013-partition-array-into-three-parts-with-equal-sum](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/1013-partition-array-into-three-parts-with-equal-sum) |
 | [1323-maximum-69-number](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/1323-maximum-69-number) |
+| [2560-house-robber-iv](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/2560-house-robber-iv) |
 | [3074-apple-redistribution-into-boxes](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/3074-apple-redistribution-into-boxes) |
 | [4000-largest-integer-with-given-digit-sum](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/4000-largest-integer-with-given-digit-sum) |
 ## Quicksort
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0056-merge-intervals](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0056-merge-intervals) |
 | [0455-assign-cookies](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0455-assign-cookies) |
 | [0976-largest-perimeter-triangle](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0976-largest-perimeter-triangle) |
 ## Dynamic Programming
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0045-jump-game-ii](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0055-jump-game) |
 | [0070-climbing-stairs](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0070-climbing-stairs) |
@@ -180,9 +183,10 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0486-predict-the-winner](https://github.com/mekasowjanya24/Leetcode_sol/tree/main/0486-predict-the-winner/) | Medium |
 | [0509-fibonacci-number](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0509-fibonacci-number) |
 | [0678-valid-parenthesis-string](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0678-valid-parenthesis-string) |
+| [2560-house-robber-iv](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/2560-house-robber-iv) |
 ## Stack
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0225-implement-stack-using-queues](https://github.com/mekasowjanya24/Leetcode_sol/tree/main/0225-implement-stack-using-queues/) | Easy |
 | [0232-implement-queue-using-stacks](https://github.com/mekasowjanya24/Leetcode_sol/tree/main/0232-implement-queue-using-stacks/) | Easy |
 | [0496-next-greater-element-i](https://github.com/mekasowjanya24/Leetcode_sol/tree/main/0496-next-greater-element-i/) | Easy |
@@ -191,44 +195,44 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0682-baseball-game](https://github.com/mekasowjanya24/Leetcode_sol/tree/main/0682-baseball-game/) | Easy |
 | [1021-remove-outermost-parentheses](https://github.com/mekasowjanya24/Leetcode_sol/tree/main/1021-remove-outermost-parentheses/) | Easy |
 ## Bracket Sequences
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0678-valid-parenthesis-string](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0678-valid-parenthesis-string) |
 | [1021-remove-outermost-parentheses](https://github.com/mekasowjanya24/Leetcode_sol/tree/main/1021-remove-outermost-parentheses/) | Easy |
 ## Polygons
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0976-largest-perimeter-triangle](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0976-largest-perimeter-triangle) |
 ## Design
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0225-implement-stack-using-queues](https://github.com/mekasowjanya24/Leetcode_sol/tree/main/0225-implement-stack-using-queues/) | Easy |
 | [0232-implement-queue-using-stacks](https://github.com/mekasowjanya24/Leetcode_sol/tree/main/0232-implement-queue-using-stacks/) | Easy |
 ## Queue
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0225-implement-stack-using-queues](https://github.com/mekasowjanya24/Leetcode_sol/tree/main/0225-implement-stack-using-queues/) | Easy |
 | [0232-implement-queue-using-stacks](https://github.com/mekasowjanya24/Leetcode_sol/tree/main/0232-implement-queue-using-stacks/) | Easy |
 ## Zero-Sum Game
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0486-predict-the-winner](https://github.com/mekasowjanya24/Leetcode_sol/tree/main/0486-predict-the-winner/) | Medium |
 ## Matrix
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0566-reshape-the-matrix](https://github.com/mekasowjanya24/Leetcode_sol/tree/main/0566-reshape-the-matrix/) | Easy |
 ## Sliding Window
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/mekasowjanya24/Leetcode_sol/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
 ## Monotonic Stack
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0496-next-greater-element-i](https://github.com/mekasowjanya24/Leetcode_sol/tree/main/0496-next-greater-element-i/) | Easy |
 | [0503-next-greater-element-ii](https://github.com/mekasowjanya24/Leetcode_sol/tree/main/0503-next-greater-element-ii/) | Medium |
 ## Memoization
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0070-climbing-stairs](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0070-climbing-stairs) |
 | [0509-fibonacci-number](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0509-fibonacci-number) |
 <!---LeetCode Topics End-->
