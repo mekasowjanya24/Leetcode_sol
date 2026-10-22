@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0002-add-two-numbers](https://github.com/mekasowjanya24/Leetcode_sol/tree/main/0002-add-two-numbers/) | Medium |
 | [0007-reverse-integer](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0009-palindrome-number) |
 | [0029-divide-two-integers](https://github.com/mekasowjanya24/Leetcode_sol/tree/main/0029-divide-two-integers/) | Medium |
@@ -109,6 +110,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Recursion
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0002-add-two-numbers](https://github.com/mekasowjanya24/Leetcode_sol/tree/main/0002-add-two-numbers/) | Medium |
 | [0050-powx-n](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0050-powx-n) |
 | [0326-power-of-three](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0342-power-of-four) |
@@ -250,4 +252,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- | ------- |
 | [0070-climbing-stairs](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0070-climbing-stairs) |
 | [0509-fibonacci-number](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0509-fibonacci-number) |
+## Linked List
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0002-add-two-numbers](https://github.com/mekasowjanya24/Leetcode_sol/tree/main/0002-add-two-numbers/) | Medium |
 <!---LeetCode Topics End-->
