@@ -62,6 +62,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0119-pascals-triangle-ii](https://github.com/mekasowjanya24/Leetcode_sol/tree/main/0119-pascals-triangle-ii/) | Easy |
 | [0128-longest-consecutive-sequence](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0128-longest-consecutive-sequence) |
 | [0198-house-robber](https://github.com/mekasowjanya24/Leetcode_sol/tree/main/0198-house-robber/) | Medium |
+| [0209-minimum-size-subarray-sum](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0209-minimum-size-subarray-sum) |
 | [0213-house-robber-ii](https://github.com/mekasowjanya24/Leetcode_sol/tree/main/0213-house-robber-ii/) | Medium |
 | [0229-majority-element-ii](https://github.com/mekasowjanya24/Leetcode_sol/tree/main/0229-majority-element-ii/) | Medium |
 | [0349-intersection-of-two-arrays](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0349-intersection-of-two-arrays) |
@@ -107,6 +108,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0209-minimum-size-subarray-sum](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0209-minimum-size-subarray-sum) |
 | [0349-intersection-of-two-arrays](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0349-intersection-of-two-arrays) |
 | [1855-maximum-distance-between-a-pair-of-values](https://github.com/mekasowjanya24/Leetcode_sol/tree/main/1855-maximum-distance-between-a-pair-of-values/) | Medium |
 | [2560-house-robber-iv](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/2560-house-robber-iv) |
@@ -258,6 +260,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/mekasowjanya24/Leetcode_sol/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
+| [0209-minimum-size-subarray-sum](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0209-minimum-size-subarray-sum) |
 ## Monotonic Stack
 |  |
 | ------- |
@@ -284,6 +287,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Prefix Sum
 |  |
 | ------- |
+| [0209-minimum-size-subarray-sum](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0209-minimum-size-subarray-sum) |
 | [0560-subarray-sum-equals-k](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0560-subarray-sum-equals-k) |
 ## Union-Find
 |  |
