@@ -80,6 +80,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0860-lemonade-change](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0860-lemonade-change) |
 | [0908-smallest-range-i](https://github.com/mekasowjanya24/Leetcode_sol/tree/main/0908-smallest-range-i/) | Easy |
 | [0930-binary-subarrays-with-sum](https://github.com/mekasowjanya24/Leetcode_sol/tree/main/0930-binary-subarrays-with-sum/) | Medium |
+| [0974-subarray-sums-divisible-by-k](https://github.com/mekasowjanya24/Leetcode_sol/tree/main/0974-subarray-sums-divisible-by-k/) | Medium |
 | [0976-largest-perimeter-triangle](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0976-largest-perimeter-triangle) |
 | [1013-partition-array-into-three-parts-with-equal-sum](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/1013-partition-array-into-three-parts-with-equal-sum) |
 | [1314-matrix-block-sum](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/1314-matrix-block-sum) |
@@ -100,6 +101,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0525-contiguous-array](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0525-contiguous-array) |
 | [0560-subarray-sum-equals-k](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0560-subarray-sum-equals-k) |
 | [0930-binary-subarrays-with-sum](https://github.com/mekasowjanya24/Leetcode_sol/tree/main/0930-binary-subarrays-with-sum/) | Medium |
+| [0974-subarray-sums-divisible-by-k](https://github.com/mekasowjanya24/Leetcode_sol/tree/main/0974-subarray-sums-divisible-by-k/) | Medium |
 ## Two Pointers
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -298,6 +300,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0525-contiguous-array](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0525-contiguous-array) |
 | [0560-subarray-sum-equals-k](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0560-subarray-sum-equals-k) |
 | [0930-binary-subarrays-with-sum](https://github.com/mekasowjanya24/Leetcode_sol/tree/main/0930-binary-subarrays-with-sum/) | Medium |
+| [0974-subarray-sums-divisible-by-k](https://github.com/mekasowjanya24/Leetcode_sol/tree/main/0974-subarray-sums-divisible-by-k/) | Medium |
 | [1314-matrix-block-sum](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/1314-matrix-block-sum) |
 ## Union-Find
 | Problem Name | Difficulty |
