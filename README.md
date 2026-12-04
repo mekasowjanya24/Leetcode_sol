@@ -81,6 +81,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0908-smallest-range-i](https://github.com/mekasowjanya24/Leetcode_sol/tree/main/0908-smallest-range-i/) | Easy |
 | [0976-largest-perimeter-triangle](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0976-largest-perimeter-triangle) |
 | [1013-partition-array-into-three-parts-with-equal-sum](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/1013-partition-array-into-three-parts-with-equal-sum) |
+| [1314-matrix-block-sum](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/1314-matrix-block-sum) |
 | [1855-maximum-distance-between-a-pair-of-values](https://github.com/mekasowjanya24/Leetcode_sol/tree/main/1855-maximum-distance-between-a-pair-of-values/) | Medium |
 | [2560-house-robber-iv](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/2560-house-robber-iv) |
 | [3074-apple-redistribution-into-boxes](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/3074-apple-redistribution-into-boxes) |
@@ -258,6 +259,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0048-rotate-image](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0048-rotate-image) |
 | [0566-reshape-the-matrix](https://github.com/mekasowjanya24/Leetcode_sol/tree/main/0566-reshape-the-matrix/) | Easy |
+| [1314-matrix-block-sum](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/1314-matrix-block-sum) |
 ## Sliding Window
 |  |
 | ------- |
@@ -292,6 +294,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0209-minimum-size-subarray-sum](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0209-minimum-size-subarray-sum) |
 | [0525-contiguous-array](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0525-contiguous-array) |
 | [0560-subarray-sum-equals-k](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0560-subarray-sum-equals-k) |
+| [1314-matrix-block-sum](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/1314-matrix-block-sum) |
 ## Union-Find
 |  |
 | ------- |
