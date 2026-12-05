@@ -106,6 +106,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0011-container-with-most-water](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0011-container-with-most-water) |
+| [0019-remove-nth-node-from-end-of-list](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0061-rotate-list](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0061-rotate-list) |
 | [0075-sort-colors](https://github.com/mekasowjanya24/Leetcode_sol/tree/main/0075-sort-colors/) | Medium |
 | [0345-reverse-vowels-of-a-string](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0345-reverse-vowels-of-a-string) |
@@ -284,6 +285,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/mekasowjanya24/Leetcode_sol/tree/main/0002-add-two-numbers/) | Medium |
+| [0019-remove-nth-node-from-end-of-list](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0061-rotate-list](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0061-rotate-list) |
 ## Bubble Sort
 |  |
