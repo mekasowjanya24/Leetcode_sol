@@ -94,6 +94,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0003-longest-substring-without-repeating-characters](https://github.com/mekasowjanya24/Leetcode_sol/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
 | [0128-longest-consecutive-sequence](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0128-longest-consecutive-sequence) |
 | [0141-linked-list-cycle](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0141-linked-list-cycle) |
+| [0160-intersection-of-two-linked-lists](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0160-intersection-of-two-linked-lists) |
 | [0229-majority-element-ii](https://github.com/mekasowjanya24/Leetcode_sol/tree/main/0229-majority-element-ii/) | Medium |
 | [0349-intersection-of-two-arrays](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0349-intersection-of-two-arrays) |
 | [0383-ransom-note](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0383-ransom-note) |
@@ -111,6 +112,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0061-rotate-list](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0061-rotate-list) |
 | [0075-sort-colors](https://github.com/mekasowjanya24/Leetcode_sol/tree/main/0075-sort-colors/) | Medium |
 | [0141-linked-list-cycle](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0141-linked-list-cycle) |
+| [0160-intersection-of-two-linked-lists](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0160-intersection-of-two-linked-lists) |
 | [0345-reverse-vowels-of-a-string](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0345-reverse-vowels-of-a-string) |
 | [0349-intersection-of-two-arrays](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0349-intersection-of-two-arrays) |
 | [0455-assign-cookies](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0455-assign-cookies) |
@@ -291,6 +293,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0019-remove-nth-node-from-end-of-list](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0061-rotate-list](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0061-rotate-list) |
 | [0141-linked-list-cycle](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0141-linked-list-cycle) |
+| [0160-intersection-of-two-linked-lists](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0160-intersection-of-two-linked-lists) |
 | [0203-remove-linked-list-elements](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0203-remove-linked-list-elements) |
 ## Bubble Sort
 |  |
