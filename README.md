@@ -139,6 +139,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0002-add-two-numbers](https://github.com/mekasowjanya24/Leetcode_sol/tree/main/0002-add-two-numbers/) | Medium |
+| [0021-merge-two-sorted-lists](https://github.com/mekasowjanya24/Leetcode_sol/tree/main/0021-merge-two-sorted-lists/) | Easy |
 | [0050-powx-n](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0050-powx-n) |
 | [0203-remove-linked-list-elements](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0203-remove-linked-list-elements) |
 | [0326-power-of-three](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0326-power-of-three) |
@@ -291,6 +292,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- | ------- |
 | [0002-add-two-numbers](https://github.com/mekasowjanya24/Leetcode_sol/tree/main/0002-add-two-numbers/) | Medium |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0019-remove-nth-node-from-end-of-list) |
+| [0021-merge-two-sorted-lists](https://github.com/mekasowjanya24/Leetcode_sol/tree/main/0021-merge-two-sorted-lists/) | Easy |
 | [0061-rotate-list](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0061-rotate-list) |
 | [0141-linked-list-cycle](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0141-linked-list-cycle) |
 | [0160-intersection-of-two-linked-lists](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0160-intersection-of-two-linked-lists) |
