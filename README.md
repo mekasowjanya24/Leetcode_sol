@@ -136,6 +136,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0002-add-two-numbers](https://github.com/mekasowjanya24/Leetcode_sol/tree/main/0002-add-two-numbers/) | Medium |
 | [0050-powx-n](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0050-powx-n) |
+| [0203-remove-linked-list-elements](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0203-remove-linked-list-elements) |
 | [0326-power-of-three](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0326-power-of-three) |
 | [0342-power-of-four](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0342-power-of-four) |
 | [0486-predict-the-winner](https://github.com/mekasowjanya24/Leetcode_sol/tree/main/0486-predict-the-winner/) | Medium |
@@ -287,6 +288,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0002-add-two-numbers](https://github.com/mekasowjanya24/Leetcode_sol/tree/main/0002-add-two-numbers/) | Medium |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0061-rotate-list](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0061-rotate-list) |
+| [0203-remove-linked-list-elements](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0203-remove-linked-list-elements) |
 ## Bubble Sort
 |  |
 | ------- |
