@@ -47,12 +47,13 @@ class LRUCache {
     public void put(int key, int value) {
         if(map.containsKey(key))
         delete(map.get(key));
-        insert(key,value);
-        if(map.size()>capacity){
+        
+        else if(map.size()==capacity){
             Node lru=last.prev;
             delete(lru);
             map.remove(lru.key);
         }
+        insert(key,value);
         
     }
 }
