@@ -27,7 +27,8 @@ class Solution {
             }
            
                 while(!st.isEmpty()){
-                    temp1.next=st.pop();
+                    temp1.next=st.peek();
+                    st.pop();
                     temp1=temp1.next;
                 
             }
