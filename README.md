@@ -36,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/mekasowjanya24/Leetcode_sol/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
+| [0020-valid-parentheses](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0020-valid-parentheses) |
 | [0067-add-binary](https://github.com/mekasowjanya24/Leetcode_sol/tree/main/0067-add-binary/) | Easy |
 | [0168-excel-sheet-column-title](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0168-excel-sheet-column-title) |
 | [0345-reverse-vowels-of-a-string](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0345-reverse-vowels-of-a-string) |
@@ -244,6 +245,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Stack
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0020-valid-parentheses) |
 | [0225-implement-stack-using-queues](https://github.com/mekasowjanya24/Leetcode_sol/tree/main/0225-implement-stack-using-queues/) | Easy |
 | [0232-implement-queue-using-stacks](https://github.com/mekasowjanya24/Leetcode_sol/tree/main/0232-implement-queue-using-stacks/) | Easy |
 | [0234-palindrome-linked-list](https://github.com/mekasowjanya24/Leetcode_sol/tree/main/0234-palindrome-linked-list/) | Easy |
@@ -255,6 +257,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bracket Sequences
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0020-valid-parentheses) |
 | [0678-valid-parenthesis-string](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0678-valid-parenthesis-string) |
 | [1021-remove-outermost-parentheses](https://github.com/mekasowjanya24/Leetcode_sol/tree/main/1021-remove-outermost-parentheses/) | Easy |
 ## Polygons
