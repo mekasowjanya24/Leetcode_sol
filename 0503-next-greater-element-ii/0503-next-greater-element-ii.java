@@ -1,15 +1,13 @@
 class Solution {
     public int[] nextGreaterElements(int[] nums) {
         int n=nums.length;
+        Stack<Integer>st=new Stack<>();
         int ans[]=new int[n];
-        Arrays.fill(ans,-1);
-        Deque<Integer>stack=new ArrayDeque<>();
-        for(int i=0;i<2*n;i++){
-            int num=nums[i%n];
-            while(!stack.isEmpty() && nums[stack.peek()]<num){
-                ans[stack.pop()]=num;
-            }
-            if(i<n) stack.push(i);
+        for(int i=2*n-1;i>=0;i--){
+            while(!st.empty() && st.peek()<=nums[i%n])st.pop();
+            if(i<n)
+            ans[i]=st.empty()?-1:st.peek();
+            st.push(nums[i%n]);
         }
         return ans;
     }
