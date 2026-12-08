@@ -1,49 +1,46 @@
-import java.util.*;
-public class Solution {
-
-    // Function to check if the string is a valid parenthesis string using greedy approach
+class Solution {
     public boolean checkValidString(String s) {
-
-        // Variable to track minimum possible open brackets at current index
-        int minOpen = 0;
-
-        // Variable to track maximum possible open brackets at current index
-        int maxOpen = 0;
-
-        // Traverse through each character in the string
-        for (int i = 0; i < s.length(); i++) {
-
-            // Get current character
-            char c = s.charAt(i);
-
-            // If character is '(', it increases both minOpen and maxOpen
-            if (c == '(') {
-                minOpen++;
-                maxOpen++;
-            }
-
-            // If character is ')', it decreases both minOpen and maxOpen
-            else if (c == ')') {
-                minOpen--;
-                maxOpen--;
-            }
-
-            // If character is '*', it can be '(', ')' or ''
-            else {
-                  // if '*' is ')'
-                minOpen--;   
-                 // if '*' is '('
-                maxOpen++;    
-            }
-
-            // If maxOpen becomes negative, too many closing brackets : invalid string
-            if (maxOpen < 0) return false;
-
-            // minOpen can't go below 0, as we can't have negative unmatched '('
-            if (minOpen < 0) minOpen = 0;
-        }
-
-        // If minOpen is 0 at the end, it's a valid configuration
-        return minOpen == 0;
+      /*  return valid(s,0,0);
     }
+    public boolean valid(String s,int c,int ind){
+        if(ind==s.length() &&c==0)return true;
+        if(ind==s.length() && c!=0)return false;
+        if(c<0)return false;
+        if(s.charAt(ind)=='(')
+        return valid(s,c+1,ind+1);
+        else if(s.charAt(ind)==')')
+        return valid(s,c-1,ind+1);
+        else
+        return ( valid(s,c+1,ind+1)|| valid(s,c-1,ind+1)|| valid(s,c,ind+1));
+    }*///tle
+    Stack<Integer>op=new Stack<>();
+    Stack<Integer>sa=new Stack<>();
+    for(int i=0;i<s.length();i++){
+        char ch=s.charAt(i);
+        if(ch=='(')
+        op.push(i);
+        else if(ch=='*')
+        sa.push(i);
+        else
+        {
+            if(!op.empty())
+            op.pop();
+            else if(!sa.empty())
+            sa.pop();
+            else
+            return false;
+        }
+    }
+    while(!op.empty()){
+        if(sa.empty())return false;
+        if(op.peek()<sa.peek()){
+            op.pop();
+            sa.pop();
+        }
+        else
+        return false;
+    }
+    return true;
+    }
+
 }
