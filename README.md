@@ -2,8 +2,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 <!---LeetCode Topics Start-->
 # LeetCode Topics
 ## Math
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0002-add-two-numbers](https://github.com/mekasowjanya24/Leetcode_sol/tree/main/0002-add-two-numbers/) | Medium |
 | [0007-reverse-integer](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0009-palindrome-number) |
@@ -34,8 +34,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/mekasowjanya24/Leetcode_sol/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 | [4000-largest-integer-with-given-digit-sum](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/4000-largest-integer-with-given-digit-sum) |
 ## String
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/mekasowjanya24/Leetcode_sol/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
 | [0020-valid-parentheses](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0020-valid-parentheses) |
 | [0067-add-binary](https://github.com/mekasowjanya24/Leetcode_sol/tree/main/0067-add-binary/) | Easy |
@@ -50,8 +50,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1021-remove-outermost-parentheses](https://github.com/mekasowjanya24/Leetcode_sol/tree/main/1021-remove-outermost-parentheses/) | Easy |
 | [1154-day-of-the-year](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/1154-day-of-the-year) |
 ## Array
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0001-two-sum](https://github.com/mekasowjanya24/Leetcode_sol/tree/main/0001-two-sum/) | Easy |
 | [0011-container-with-most-water](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0011-container-with-most-water) |
 | [0042-trapping-rain-water](https://github.com/mekasowjanya24/Leetcode_sol/tree/main/0042-trapping-rain-water/) | Hard |
@@ -96,8 +96,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3074-apple-redistribution-into-boxes](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/3074-apple-redistribution-into-boxes) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/mekasowjanya24/Leetcode_sol/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 ## Hash Table
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0001-two-sum](https://github.com/mekasowjanya24/Leetcode_sol/tree/main/0001-two-sum/) | Easy |
 | [0003-longest-substring-without-repeating-characters](https://github.com/mekasowjanya24/Leetcode_sol/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
 | [0128-longest-consecutive-sequence](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0128-longest-consecutive-sequence) |
@@ -115,8 +115,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0974-subarray-sums-divisible-by-k](https://github.com/mekasowjanya24/Leetcode_sol/tree/main/0974-subarray-sums-divisible-by-k/) | Medium |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/mekasowjanya24/Leetcode_sol/tree/main/1658-minimum-operations-to-reduce-x-to-zero/) | Medium |
 ## Two Pointers
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0011-container-with-most-water](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0011-container-with-most-water) |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0042-trapping-rain-water](https://github.com/mekasowjanya24/Leetcode_sol/tree/main/0042-trapping-rain-water/) | Hard |
@@ -131,16 +131,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0876-middle-of-the-linked-list](https://github.com/mekasowjanya24/Leetcode_sol/tree/main/0876-middle-of-the-linked-list/) | Easy |
 | [1855-maximum-distance-between-a-pair-of-values](https://github.com/mekasowjanya24/Leetcode_sol/tree/main/1855-maximum-distance-between-a-pair-of-values/) | Medium |
 ## Binary Search
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0209-minimum-size-subarray-sum) |
 | [0349-intersection-of-two-arrays](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0349-intersection-of-two-arrays) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/mekasowjanya24/Leetcode_sol/tree/main/1658-minimum-operations-to-reduce-x-to-zero/) | Medium |
 | [1855-maximum-distance-between-a-pair-of-values](https://github.com/mekasowjanya24/Leetcode_sol/tree/main/1855-maximum-distance-between-a-pair-of-values/) | Medium |
 | [2560-house-robber-iv](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/2560-house-robber-iv) |
 ## Sorting
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0056-merge-intervals](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/mekasowjanya24/Leetcode_sol/tree/main/0075-sort-colors/) | Medium |
 | [0229-majority-element-ii](https://github.com/mekasowjanya24/Leetcode_sol/tree/main/0229-majority-element-ii/) | Medium |
@@ -151,8 +151,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3074-apple-redistribution-into-boxes](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/3074-apple-redistribution-into-boxes) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/mekasowjanya24/Leetcode_sol/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 ## Recursion
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0002-add-two-numbers](https://github.com/mekasowjanya24/Leetcode_sol/tree/main/0002-add-two-numbers/) | Medium |
 | [0021-merge-two-sorted-lists](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0021-merge-two-sorted-lists) |
 | [0025-reverse-nodes-in-k-group](https://github.com/mekasowjanya24/Leetcode_sol/tree/main/0025-reverse-nodes-in-k-group/) | Hard |
@@ -165,30 +165,30 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0486-predict-the-winner](https://github.com/mekasowjanya24/Leetcode_sol/tree/main/0486-predict-the-winner/) | Medium |
 | [0509-fibonacci-number](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0509-fibonacci-number) |
 ## Brainteaser
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0292-nim-game](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0292-nim-game) |
 ## Minimax
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0292-nim-game](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0292-nim-game) |
 | [0486-predict-the-winner](https://github.com/mekasowjanya24/Leetcode_sol/tree/main/0486-predict-the-winner/) | Medium |
 ## Game Theory
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0292-nim-game](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0292-nim-game) |
 | [0486-predict-the-winner](https://github.com/mekasowjanya24/Leetcode_sol/tree/main/0486-predict-the-winner/) | Medium |
 ## Nim Game
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0292-nim-game](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0292-nim-game) |
 ## Impartial Game
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0292-nim-game](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0292-nim-game) |
 ## Simulation
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0067-add-binary](https://github.com/mekasowjanya24/Leetcode_sol/tree/main/0067-add-binary/) | Easy |
 | [0412-fizz-buzz](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0412-fizz-buzz) |
 | [0415-add-strings](https://github.com/mekasowjanya24/Leetcode_sol/tree/main/0415-add-strings/) | Easy |
@@ -196,24 +196,24 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0566-reshape-the-matrix](https://github.com/mekasowjanya24/Leetcode_sol/tree/main/0566-reshape-the-matrix/) | Easy |
 | [0682-baseball-game](https://github.com/mekasowjanya24/Leetcode_sol/tree/main/0682-baseball-game/) | Easy |
 ## Bit Manipulation
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0029-divide-two-integers](https://github.com/mekasowjanya24/Leetcode_sol/tree/main/0029-divide-two-integers/) | Medium |
 | [0067-add-binary](https://github.com/mekasowjanya24/Leetcode_sol/tree/main/0067-add-binary/) | Easy |
 | [0191-number-of-1-bits](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0191-number-of-1-bits) |
 | [0342-power-of-four](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0342-power-of-four) |
 ## Divide and Conquer
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0191-number-of-1-bits](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0191-number-of-1-bits) |
 ## Counting
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0229-majority-element-ii](https://github.com/mekasowjanya24/Leetcode_sol/tree/main/0229-majority-element-ii/) | Medium |
 | [0383-ransom-note](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0383-ransom-note) |
 ## Greedy
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0011-container-with-most-water](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0011-container-with-most-water) |
 | [0045-jump-game-ii](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0055-jump-game) |
@@ -230,15 +230,15 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/mekasowjanya24/Leetcode_sol/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
 | [4000-largest-integer-with-given-digit-sum](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/4000-largest-integer-with-given-digit-sum) |
 ## Quicksort
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0056-merge-intervals](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/mekasowjanya24/Leetcode_sol/tree/main/0075-sort-colors/) | Medium |
 | [0455-assign-cookies](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0455-assign-cookies) |
 | [0976-largest-perimeter-triangle](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0976-largest-perimeter-triangle) |
 ## Dynamic Programming
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0042-trapping-rain-water](https://github.com/mekasowjanya24/Leetcode_sol/tree/main/0042-trapping-rain-water/) | Hard |
 | [0045-jump-game-ii](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0045-jump-game-ii) |
 | [0055-jump-game](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0055-jump-game) |
@@ -253,8 +253,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0678-valid-parenthesis-string](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0678-valid-parenthesis-string) |
 | [2560-house-robber-iv](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/2560-house-robber-iv) |
 ## Stack
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0020-valid-parentheses](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0020-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/mekasowjanya24/Leetcode_sol/tree/main/0042-trapping-rain-water/) | Hard |
 | [0084-largest-rectangle-in-histogram](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0084-largest-rectangle-in-histogram) |
@@ -271,61 +271,61 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0739-daily-temperatures](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0739-daily-temperatures) |
 | [1021-remove-outermost-parentheses](https://github.com/mekasowjanya24/Leetcode_sol/tree/main/1021-remove-outermost-parentheses/) | Easy |
 ## Bracket Sequences
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0020-valid-parentheses](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0020-valid-parentheses) |
 | [0678-valid-parenthesis-string](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0678-valid-parenthesis-string) |
 | [1021-remove-outermost-parentheses](https://github.com/mekasowjanya24/Leetcode_sol/tree/main/1021-remove-outermost-parentheses/) | Easy |
 ## Polygons
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0976-largest-perimeter-triangle](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0976-largest-perimeter-triangle) |
 ## Design
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0146-lru-cache](https://github.com/mekasowjanya24/Leetcode_sol/tree/main/0146-lru-cache/) | Medium |
 | [0225-implement-stack-using-queues](https://github.com/mekasowjanya24/Leetcode_sol/tree/main/0225-implement-stack-using-queues/) | Easy |
 | [0232-implement-queue-using-stacks](https://github.com/mekasowjanya24/Leetcode_sol/tree/main/0232-implement-queue-using-stacks/) | Easy |
 ## Queue
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0225-implement-stack-using-queues](https://github.com/mekasowjanya24/Leetcode_sol/tree/main/0225-implement-stack-using-queues/) | Easy |
 | [0232-implement-queue-using-stacks](https://github.com/mekasowjanya24/Leetcode_sol/tree/main/0232-implement-queue-using-stacks/) | Easy |
 | [0239-sliding-window-maximum](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0239-sliding-window-maximum) |
 ## Zero-Sum Game
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0486-predict-the-winner](https://github.com/mekasowjanya24/Leetcode_sol/tree/main/0486-predict-the-winner/) | Medium |
 ## Matrix
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0048-rotate-image](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0048-rotate-image) |
 | [0566-reshape-the-matrix](https://github.com/mekasowjanya24/Leetcode_sol/tree/main/0566-reshape-the-matrix/) | Easy |
 | [1314-matrix-block-sum](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/1314-matrix-block-sum) |
 ## Sliding Window
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/mekasowjanya24/Leetcode_sol/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
 | [0209-minimum-size-subarray-sum](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0209-minimum-size-subarray-sum) |
 | [0239-sliding-window-maximum](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0239-sliding-window-maximum) |
 | [0930-binary-subarrays-with-sum](https://github.com/mekasowjanya24/Leetcode_sol/tree/main/0930-binary-subarrays-with-sum/) | Medium |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/mekasowjanya24/Leetcode_sol/tree/main/1658-minimum-operations-to-reduce-x-to-zero/) | Medium |
 ## Monotonic Stack
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0042-trapping-rain-water](https://github.com/mekasowjanya24/Leetcode_sol/tree/main/0042-trapping-rain-water/) | Hard |
 | [0084-largest-rectangle-in-histogram](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0084-largest-rectangle-in-histogram) |
 | [0496-next-greater-element-i](https://github.com/mekasowjanya24/Leetcode_sol/tree/main/0496-next-greater-element-i/) | Easy |
 | [0503-next-greater-element-ii](https://github.com/mekasowjanya24/Leetcode_sol/tree/main/0503-next-greater-element-ii/) | Medium |
 | [0739-daily-temperatures](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0739-daily-temperatures) |
 ## Memoization
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0070-climbing-stairs](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0070-climbing-stairs) |
 | [0509-fibonacci-number](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0509-fibonacci-number) |
 ## Linked List
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0002-add-two-numbers](https://github.com/mekasowjanya24/Leetcode_sol/tree/main/0002-add-two-numbers/) | Medium |
 | [0019-remove-nth-node-from-end-of-list](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0019-remove-nth-node-from-end-of-list) |
 | [0021-merge-two-sorted-lists](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0021-merge-two-sorted-lists) |
@@ -340,16 +340,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0430-flatten-a-multilevel-doubly-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/mekasowjanya24/Leetcode_sol/tree/main/0876-middle-of-the-linked-list/) | Easy |
 ## Bubble Sort
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0075-sort-colors](https://github.com/mekasowjanya24/Leetcode_sol/tree/main/0075-sort-colors/) | Medium |
 ## Boyer–Moore Majority Vote Algorithm
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0229-majority-element-ii](https://github.com/mekasowjanya24/Leetcode_sol/tree/main/0229-majority-element-ii/) | Medium |
 ## Prefix Sum
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0209-minimum-size-subarray-sum](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0209-minimum-size-subarray-sum) |
 | [0525-contiguous-array](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0525-contiguous-array) |
 | [0560-subarray-sum-equals-k](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0560-subarray-sum-equals-k) |
@@ -358,69 +358,73 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1314-matrix-block-sum](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/1314-matrix-block-sum) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/mekasowjanya24/Leetcode_sol/tree/main/1658-minimum-operations-to-reduce-x-to-zero/) | Medium |
 ## Union-Find
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0128-longest-consecutive-sequence](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0128-longest-consecutive-sequence) |
 ## Floyd's Cycle Finding Algorithm
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0141-linked-list-cycle](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0141-linked-list-cycle) |
 ## Doubly-Linked List
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0146-lru-cache](https://github.com/mekasowjanya24/Leetcode_sol/tree/main/0146-lru-cache/) | Medium |
 | [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0430-flatten-a-multilevel-doubly-linked-list) |
 ## Range Minimum/Maximum Query
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0084-largest-rectangle-in-histogram](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0084-largest-rectangle-in-histogram) |
 | [0239-sliding-window-maximum](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0239-sliding-window-maximum) |
 ## Heap (Priority Queue)
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0239-sliding-window-maximum](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0239-sliding-window-maximum) |
 ## Monotonic Queue
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0239-sliding-window-maximum](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0239-sliding-window-maximum) |
 ## Depth-First Search
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0094-binary-tree-inorder-traversal) |
 | [0101-symmetric-tree](https://github.com/mekasowjanya24/Leetcode_sol/tree/main/0101-symmetric-tree/) | Easy |
+| [0104-maximum-depth-of-binary-tree](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0144-binary-tree-preorder-traversal](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/mekasowjanya24/Leetcode_sol/tree/main/0145-binary-tree-postorder-traversal/) | Easy |
 | [0430-flatten-a-multilevel-doubly-linked-list](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0430-flatten-a-multilevel-doubly-linked-list) |
 | [0572-subtree-of-another-tree](https://github.com/mekasowjanya24/Leetcode_sol/tree/main/0572-subtree-of-another-tree/) | Easy |
 ## Tree
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0094-binary-tree-inorder-traversal) |
 | [0101-symmetric-tree](https://github.com/mekasowjanya24/Leetcode_sol/tree/main/0101-symmetric-tree/) | Easy |
 | [0102-binary-tree-level-order-traversal](https://github.com/mekasowjanya24/Leetcode_sol/tree/main/0102-binary-tree-level-order-traversal/) | Medium |
+| [0104-maximum-depth-of-binary-tree](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0144-binary-tree-preorder-traversal](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/mekasowjanya24/Leetcode_sol/tree/main/0145-binary-tree-postorder-traversal/) | Easy |
 | [0572-subtree-of-another-tree](https://github.com/mekasowjanya24/Leetcode_sol/tree/main/0572-subtree-of-another-tree/) | Easy |
 ## Binary Tree
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0094-binary-tree-inorder-traversal) |
 | [0101-symmetric-tree](https://github.com/mekasowjanya24/Leetcode_sol/tree/main/0101-symmetric-tree/) | Easy |
 | [0102-binary-tree-level-order-traversal](https://github.com/mekasowjanya24/Leetcode_sol/tree/main/0102-binary-tree-level-order-traversal/) | Medium |
+| [0104-maximum-depth-of-binary-tree](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0104-maximum-depth-of-binary-tree) |
 | [0144-binary-tree-preorder-traversal](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/mekasowjanya24/Leetcode_sol/tree/main/0145-binary-tree-postorder-traversal/) | Easy |
 | [0572-subtree-of-another-tree](https://github.com/mekasowjanya24/Leetcode_sol/tree/main/0572-subtree-of-another-tree/) | Easy |
 ## Breadth-First Search
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0101-symmetric-tree](https://github.com/mekasowjanya24/Leetcode_sol/tree/main/0101-symmetric-tree/) | Easy |
 | [0102-binary-tree-level-order-traversal](https://github.com/mekasowjanya24/Leetcode_sol/tree/main/0102-binary-tree-level-order-traversal/) | Medium |
+| [0104-maximum-depth-of-binary-tree](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0104-maximum-depth-of-binary-tree) |
 ## String Matching
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0572-subtree-of-another-tree](https://github.com/mekasowjanya24/Leetcode_sol/tree/main/0572-subtree-of-another-tree/) | Easy |
 ## Hash Function
-| Problem Name | Difficulty |
-| ------- | ------- |
+|  |
+| ------- |
 | [0572-subtree-of-another-tree](https://github.com/mekasowjanya24/Leetcode_sol/tree/main/0572-subtree-of-another-tree/) | Easy |
 <!---LeetCode Topics End-->
