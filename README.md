@@ -83,6 +83,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0566-reshape-the-matrix](https://github.com/mekasowjanya24/Leetcode_sol/tree/main/0566-reshape-the-matrix/) | Easy |
 | [0605-can-place-flowers](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0605-can-place-flowers) |
 | [0682-baseball-game](https://github.com/mekasowjanya24/Leetcode_sol/tree/main/0682-baseball-game/) | Easy |
+| [0717-1-bit-and-2-bit-characters](https://github.com/mekasowjanya24/Leetcode_sol/tree/main/0717-1-bit-and-2-bit-characters/) | Easy |
 | [0739-daily-temperatures](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0739-daily-temperatures) |
 | [0860-lemonade-change](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0860-lemonade-change) |
 | [0908-smallest-range-i](https://github.com/mekasowjanya24/Leetcode_sol/tree/main/0908-smallest-range-i/) | Easy |
