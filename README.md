@@ -97,6 +97,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1314-matrix-block-sum](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/1314-matrix-block-sum) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/mekasowjanya24/Leetcode_sol/tree/main/1658-minimum-operations-to-reduce-x-to-zero/) | Medium |
 | [1855-maximum-distance-between-a-pair-of-values](https://github.com/mekasowjanya24/Leetcode_sol/tree/main/1855-maximum-distance-between-a-pair-of-values/) | Medium |
+| [2425-bitwise-xor-of-all-pairings](https://github.com/mekasowjanya24/Leetcode_sol/tree/main/2425-bitwise-xor-of-all-pairings/) | Medium |
 | [2560-house-robber-iv](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/2560-house-robber-iv) |
 | [3074-apple-redistribution-into-boxes](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/3074-apple-redistribution-into-boxes) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/mekasowjanya24/Leetcode_sol/tree/main/3732-maximum-product-of-three-elements-after-one-replacement/) | Medium |
@@ -176,6 +177,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0292-nim-game](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0292-nim-game) |
+| [2425-bitwise-xor-of-all-pairings](https://github.com/mekasowjanya24/Leetcode_sol/tree/main/2425-bitwise-xor-of-all-pairings/) | Medium |
 ## Minimax
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -214,6 +216,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0338-counting-bits](https://github.com/mekasowjanya24/Leetcode_sol/tree/main/0338-counting-bits/) | Easy |
 | [0342-power-of-four](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0342-power-of-four) |
 | [0389-find-the-difference](https://github.com/mekasowjanya24/Leetcode_sol/tree/main/0389-find-the-difference/) | Easy |
+| [2425-bitwise-xor-of-all-pairings](https://github.com/mekasowjanya24/Leetcode_sol/tree/main/2425-bitwise-xor-of-all-pairings/) | Medium |
 ## Divide and Conquer
 | Problem Name | Difficulty |
 | ------- | ------- |
