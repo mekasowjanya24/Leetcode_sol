@@ -202,6 +202,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0029-divide-two-integers](https://github.com/mekasowjanya24/Leetcode_sol/tree/main/0029-divide-two-integers/) | Medium |
 | [0067-add-binary](https://github.com/mekasowjanya24/Leetcode_sol/tree/main/0067-add-binary/) | Easy |
 | [0191-number-of-1-bits](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0191-number-of-1-bits) |
+| [0338-counting-bits](https://github.com/mekasowjanya24/Leetcode_sol/tree/main/0338-counting-bits/) | Easy |
 | [0342-power-of-four](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0342-power-of-four) |
 ## Divide and Conquer
 | Problem Name | Difficulty |
@@ -248,6 +249,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0119-pascals-triangle-ii](https://github.com/mekasowjanya24/Leetcode_sol/tree/main/0119-pascals-triangle-ii/) | Easy |
 | [0198-house-robber](https://github.com/mekasowjanya24/Leetcode_sol/tree/main/0198-house-robber/) | Medium |
 | [0213-house-robber-ii](https://github.com/mekasowjanya24/Leetcode_sol/tree/main/0213-house-robber-ii/) | Medium |
+| [0338-counting-bits](https://github.com/mekasowjanya24/Leetcode_sol/tree/main/0338-counting-bits/) | Easy |
 | [0435-non-overlapping-intervals](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0435-non-overlapping-intervals) |
 | [0486-predict-the-winner](https://github.com/mekasowjanya24/Leetcode_sol/tree/main/0486-predict-the-winner/) | Medium |
 | [0509-fibonacci-number](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0509-fibonacci-number) |
