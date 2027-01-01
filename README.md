@@ -13,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0067-add-binary](https://github.com/mekasowjanya24/Leetcode_sol/tree/main/0067-add-binary/) | Easy |
 | [0070-climbing-stairs](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0070-climbing-stairs) |
 | [0168-excel-sheet-column-title](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0168-excel-sheet-column-title) |
+| [0189-rotate-array](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0189-rotate-array) |
 | [0263-ugly-number](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0263-ugly-number) |
 | [0292-nim-game](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0292-nim-game) |
 | [0326-power-of-three](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0326-power-of-three) |
@@ -69,6 +70,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0118-pascals-triangle](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0118-pascals-triangle) |
 | [0119-pascals-triangle-ii](https://github.com/mekasowjanya24/Leetcode_sol/tree/main/0119-pascals-triangle-ii/) | Easy |
 | [0128-longest-consecutive-sequence](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0128-longest-consecutive-sequence) |
+| [0189-rotate-array](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0189-rotate-array) |
 | [0198-house-robber](https://github.com/mekasowjanya24/Leetcode_sol/tree/main/0198-house-robber/) | Medium |
 | [0209-minimum-size-subarray-sum](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0209-minimum-size-subarray-sum) |
 | [0213-house-robber-ii](https://github.com/mekasowjanya24/Leetcode_sol/tree/main/0213-house-robber-ii/) | Medium |
@@ -133,6 +135,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0075-sort-colors](https://github.com/mekasowjanya24/Leetcode_sol/tree/main/0075-sort-colors/) | Medium |
 | [0141-linked-list-cycle](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0141-linked-list-cycle) |
 | [0160-intersection-of-two-linked-lists](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0160-intersection-of-two-linked-lists) |
+| [0189-rotate-array](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0189-rotate-array) |
 | [0234-palindrome-linked-list](https://github.com/mekasowjanya24/Leetcode_sol/tree/main/0234-palindrome-linked-list/) | Easy |
 | [0345-reverse-vowels-of-a-string](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0345-reverse-vowels-of-a-string) |
 | [0349-intersection-of-two-arrays](https://github.com/mekasowjanya24/Leetcode_sol/tree/master/0349-intersection-of-two-arrays) |
